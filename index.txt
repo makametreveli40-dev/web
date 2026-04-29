@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>მაკა მეტრეველი | პორტფოლიო</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans Georgian', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+        .skill-card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+        .profile-img {
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+        }
+        .gallery-item {
+            overflow: hidden;
+            border-radius: 1rem;
+            position: relative;
+        }
+        .gallery-item img {
+            transition: transform 0.5s ease;
+        }
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(30, 58, 138, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-sm shadow-sm z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <span class="text-xl font-bold text-blue-900 tracking-tight">მაკა მეტრეველი</span>
+            <div class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="#home" class="hover:text-blue-600 transition">მთავარი</a>
+                <a href="#about" class="hover:text-blue-600 transition">პროფილი</a>
+                <a href="#experience" class="hover:text-blue-600 transition">გამოცდილება</a>
+                <a href="#skills" class="hover:text-blue-600 transition">უნარები</a>
+                <a href="#achievements" class="hover:text-blue-600 transition">მიღწევები</a>
+                <a href="#gallery" class="hover:text-blue-600 transition">გალერეა</a>
+                <a href="#contact" class="hover:text-blue-600 transition text-blue-700 font-bold">კონტაქტი</a>
+            </div>
+            <button class="md:hidden text-2xl" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="fixed inset-0 bg-blue-900 text-white z-40 hidden flex-col items-center justify-center space-y-8 text-2xl">
+        <a href="#home" onclick="toggleMenu()">მთავარი</a>
+        <a href="#about" onclick="toggleMenu()">პროფილი</a>
+        <a href="#experience" onclick="toggleMenu()">გამოცდილება</a>
+        <a href="#skills" onclick="toggleMenu()">უნარები</a>
+        <a href="#achievements" onclick="toggleMenu()">მიღწევები</a>
+        <a href="#gallery" onclick="toggleMenu()">გალერეა</a>
+        <a href="#contact" onclick="toggleMenu()">კონტაქტი</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient pt-32 pb-20 px-4 text-white">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between">
+            <div class="md:w-2/3 space-y-6">
+                <h2 class="text-blue-200 font-medium tracking-widest uppercase">მოგესალმებით</h2>
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight">მე ვარ მაკა მეტრეველი</h1>
+                <p class="text-xl md:text-2xl text-blue-100 max-w-2xl">
+                    განათლების მართვის ექსპერტი და ICT-ის წამყვანი მასწავლებელი.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <a href="#contact" class="bg-white text-blue-900 px-8 py-3 rounded-full font-bold hover:bg-blue-50 transition shadow-lg">დამიკავშირდით</a>
+                    <a href="#gallery" class="bg-blue-700 border-2 border-blue-500 px-8 py-3 rounded-full font-bold hover:bg-blue-600 transition">გალერეა</a>
+                </div>
+            </div>
+            <div class="md:w-1/3 mt-12 md:mt-0 flex justify-center">
+                <div class="relative w-64 h-64 md:w-80 md:h-80 bg-white/10 rounded-full border-4 border-white/20 overflow-hidden shadow-2xl">
+                    <img src="https://scontent.ftbs5-3.fna.fbcdn.net/v/t1.6435-9/91155418_2868799649872944_4902377359300100096_n.jpg?stp=c0.53.392.392a_dst-jpg_s206x206_tt6&_nc_cat=107&ccb=1-7&_nc_sid=5df8b4&_nc_ohc=r--YEb8xFMYQ7kNvwHiNQaR&_nc_oc=AdrCoUxNX7VVD5Sj7jJWC9ZFEWSF-kpssCaUxfodPjjp58lZoGYXaDs_i1vVNvWTclQ&_nc_zt=23&_nc_ht=scontent.ftbs5-3.fna&_nc_gid=UCFf9mTs1hGAxWgOYDGUfg&_nc_ss=7b2a8&oh=00_Af10Hu3KNMrBakJL5_vBEDn0004Wu9F4q7gTt2k0qz7S5w&oe=6A19CABB" 
+                         alt="მაკა მეტრეველი" 
+                         class="profile-img"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="hidden w-full h-full items-center justify-center">
+                         <i class="fas fa-user-tie text-8xl text-white/50"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Profile -->
+    <section id="about" class="py-20 px-4 bg-white">
+        <div class="max-w-4xl mx-auto text-center space-y-8">
+            <div class="inline-block p-3 bg-blue-100 rounded-2xl text-blue-900 mb-4">
+                <i class="fas fa-id-card text-2xl"></i>
+            </div>
+            <h2 class="text-3xl font-bold text-gray-900">პროფესიული პროფილი</h2>
+            <p class="text-lg leading-relaxed text-gray-600">
+                მაქვს განათლების სფეროში მუშაობისა და მართვის მრავალწლიანი გამოცდილება. 15 წლის განმავლობაში ვხელმძღვანელობდი საჯარო სკოლას, სადაც ჩემი პრიორიტეტი იყო სასწავლო პროცესის ხარისხის ამაღლება და ინოვაციური მიდგომების დანერგვა. პარალელურად, ვარ ICT-ის წამყვანი მასწავლებელი, ორიენტირებული მოსწავლეთა ტექნოლოგიური უნარების განვითარებასა და მათ საერთაშორისო სტანდარტებთან ინტეგრაციაზე.
+            </p>
+        </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section id="experience" class="py-20 px-4 bg-gray-50">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-16">სამუშაო გამოცდილება</h2>
+            
+            <div class="space-y-12 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-blue-300 before:to-transparent">
+                
+                <!-- Director -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-blue-900 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[45%] bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                        <div class="flex items-center justify-between mb-1">
+                            <div class="font-bold text-blue-900">სკოლის დირექტორი</div>
+                            <time class="text-sm font-medium text-blue-600 bg-blue-50 px-3 py-1 rounded-full">2007 - 2022</time>
+                        </div>
+                        <div class="text-gray-500 mb-4 font-medium">სსიპ ქარელის მუნიციპალიტეტის სოფელ რუისის N3 საჯარო სკოლა</div>
+                        <ul class="text-sm text-gray-600 space-y-2 list-disc pl-4">
+                            <li>სკოლის სტრატეგიული განვითარების გეგმის შემუშავება და მართვა.</li>
+                            <li>სასწავლო და ადმინისტრაციული პროცესების მონიტორინგი.</li>
+                            <li>ფინანსური და მატერიალური რესურსების ოპტიმალური მართვა.</li>
+                            <li>პოზიტიური და თანამშრომლობითი სამუშაო გარემოს შექმნა.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Teacher -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-blue-600 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[45%] bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                        <div class="flex items-center justify-between mb-1">
+                            <div class="font-bold text-blue-900">წამყვანი მასწავლებელი (ICT)</div>
+                            <time class="text-sm font-medium text-blue-600 bg-blue-50 px-3 py-1 rounded-full">2005 - დღემდე</time>
+                        </div>
+                        <div class="text-gray-500 mb-4 font-medium">სსიპ ქარელის მუნიციპალიტეტის სოფელ რუისის N3 საჯარო სკოლა</div>
+                        <ul class="text-sm text-gray-600 space-y-2 list-disc pl-4">
+                            <li>ინფორმაციული და საკომუნიკაციო ტექნოლოგიების სწავლება.</li>
+                            <li>მოსწავლეთა მომზადება ოლიმპიადებისა და კონკურსებისთვის.</li>
+                            <li>Microsoft Innovative Educator (MIE) Expert პროგრამაში მონაწილეობა.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-4 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">უნარები და კომპეტენციები</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <div class="skill-card bg-gray-50 p-8 rounded-2xl border-b-4 border-blue-900">
+                    <i class="fas fa-users-cog text-3xl text-blue-900 mb-6"></i>
+                    <h3 class="text-xl font-bold mb-3">მენეჯმენტი</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">სტრატეგიული მართვა, ლიდერობა და კრიზისების მართვის მრავალწლიანი გამოცდილება.</p>
+                </div>
+
+                <div class="skill-card bg-gray-50 p-8 rounded-2xl border-b-4 border-blue-600">
+                    <i class="fas fa-desktop text-3xl text-blue-600 mb-6"></i>
+                    <h3 class="text-xl font-bold mb-3">IT & ტექნოლოგიები</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">ინფორმაციული ტექნოლოგიების ფლობა და სწავლება საერთაშორისო სტანდარტების მიხედვით.</p>
+                </div>
+
+                <div class="skill-card bg-gray-50 p-8 rounded-2xl border-b-4 border-indigo-500">
+                    <i class="fas fa-tasks text-3xl text-indigo-500 mb-6"></i>
+                    <h3 class="text-xl font-bold mb-3">პროექტების მართვა</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">საგანმანათლებლო პროექტების დაგეგმვა, ადმინისტრირება და მონიტორინგი.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 px-4 bg-gray-50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900">სურათების გალერეა</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto mt-4 rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                <!-- Gallery Items -->
+                <div class="gallery-item aspect-video bg-gray-200">
+                    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800" alt="სკოლა" class="w-full h-full object-cover">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-bold">სასწავლო პროცესი</span>
+                    </div>
+                </div>
+                
+                <div class="gallery-item aspect-video bg-gray-200">
+                    <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&q=80&w=800" alt="სემინარი" class="w-full h-full object-cover">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-bold">კონფერენცია</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item aspect-video bg-gray-200">
+                    <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&q=80&w=800" alt="ტექნოლოგიები" class="w-full h-full object-cover">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-bold">ICT გაკვეთილი</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item aspect-video bg-gray-200">
+                    <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&q=80&w=800" alt="ჯილდო" class="w-full h-full object-cover">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-bold">დაჯილდოება</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item aspect-video bg-gray-200">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=800" alt="გუნდი" class="w-full h-full object-cover">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-bold">გუნდური მუშაობა</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item aspect-video bg-gray-200">
+                    <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=800" alt="პროექტი" class="w-full h-full object-cover">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-bold">პროექტის პრეზენტაცია</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements & Stats -->
+    <section id="achievements" class="py-20 px-4 bg-blue-900 text-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-16 text-blue-100">მიღწევები და სტატუსები</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="space-y-2">
+                    <div class="text-4xl font-bold text-blue-300">2019</div>
+                    <div class="text-sm uppercase tracking-wide opacity-80">წამყვანი მასწავლებელი</div>
+                </div>
+                <div class="space-y-2">
+                    <div class="text-4xl font-bold text-blue-300">9</div>
+                    <div class="text-sm uppercase tracking-wide opacity-80">მედალი ოლიმპიადებზე</div>
+                </div>
+                <div class="space-y-2">
+                    <div class="text-4xl font-bold text-blue-300">10</div>
+                    <div class="text-sm uppercase tracking-wide opacity-80">კრედიტი გამოცდაში</div>
+                </div>
+                <div class="space-y-2">
+                    <div class="text-4xl font-bold text-blue-300">2026</div>
+                    <div class="text-sm uppercase tracking-wide opacity-80">MIE Expert Status</div>
+                </div>
+            </div>
+
+            <div class="mt-20 grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white/10 p-6 rounded-xl flex items-start space-x-4">
+                    <i class="fas fa-award text-2xl text-blue-300 mt-1"></i>
+                    <div>
+                        <h4 class="font-bold text-lg">MIE Expert 2026</h4>
+                        <p class="text-blue-100/70 text-sm">Microsoft-ის ინოვატორი მასწავლებელი.</p>
+                    </div>
+                </div>
+                <div class="bg-white/10 p-6 rounded-xl flex items-start space-x-4">
+                    <i class="fas fa-graduation-cap text-2xl text-blue-300 mt-1"></i>
+                    <div>
+                        <h4 class="font-bold text-lg">მაგისტრი</h4>
+                        <p class="text-blue-100/70 text-sm">სპეციალობა: საერთაშორისო ეკონომიკური ურთიერთობები.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 bg-white">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-900">დამიკავშირდით</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="p-6 bg-gray-50 rounded-2xl">
+                    <i class="fas fa-phone text-blue-600 text-2xl mb-4"></i>
+                    <p class="font-bold">ტელეფონი</p>
+                    <a href="tel:+995551099777" class="text-blue-600">551 09 97 77</a>
+                </div>
+                <div class="p-6 bg-gray-50 rounded-2xl">
+                    <i class="fas fa-envelope text-blue-600 text-2xl mb-4"></i>
+                    <p class="font-bold">ელ-ფოსტა</p>
+                    <a href="mailto:mmetreveli4@gmail.com" class="text-blue-600 text-sm">mmetreveli4@gmail.com</a>
+                </div>
+                <div class="p-6 bg-gray-50 rounded-2xl">
+                    <i class="fas fa-map-marker-alt text-blue-600 text-2xl mb-4"></i>
+                    <p class="font-bold">მისამართი</p>
+                    <p class="text-gray-600 text-sm">ქარელი, ს. რუისი</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 py-10 px-4 text-center text-gray-500 text-sm border-t border-gray-200">
+        <p>© 2024 მაკა მეტრეველი. ყველა უფლება დაცულია.</p>
+        <div class="flex justify-center space-x-6 mt-4 text-xl">
+            <a href="#" class="hover:text-blue-600 transition"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="hover:text-blue-600 transition"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="hover:text-blue-600 transition"><i class="fab fa-microsoft"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+            document.body.classList.toggle('overflow-hidden');
+        }
+    </script>
+</body>
+</html>
